@@ -1,0 +1,1 @@
+Pro účely předmětu PMA - verze 2026.
